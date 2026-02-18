@@ -1,0 +1,38 @@
+.main-heading {
+    color: rgb(6, 233, 214);
+    text-align: center;
+    background-color: rgb(51, 28, 51);
+   
+}
+.paragraph {
+    color: rgb(7, 7, 7);
+    text-align: left;
+    background-color: rgb(248, 248, 248);
+}
+.image {
+    width: 750px;
+    height: 300px;
+    border-radius: 30px;
+    border-color: rgba(26, 93, 180, 0.829);
+}
+.button {
+    background-color: rgb(7, 7, 7);
+    color: rgb(248, 248, 248);
+    padding: 7px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: none;
+    margin: 10px;
+    border-radius: 19px;
+    
+    border-width: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+.image2 {
+    width: 450px;
+    height: 300px;
+    border-radius: 30px;
+    border-color: rgba(26, 93, 180, 0.829);
+}

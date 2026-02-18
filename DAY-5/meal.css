@@ -1,0 +1,30 @@
+.bg-img {
+    height: 844px; 
+    width: 390px;    
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrKeMvex7npyhrFktNRRgFgV5aOZBA-Fj63g&s);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: end;
+    
+}
+
+.meals{
+    background-color: rgb(255, 230, 4);
+        width: 390px;
+         border-top-left-radius: 20px ;
+             border-top-right-radius: 20px ;
+             color: black;
+             font-style:inherit;
+             
+}
+
+.button{
+    background-color: rgb(22, 173, 72);
+    border: none;
+    border-radius:6px ;
+    padding: 12px;
+margin-bottom: 10px;
+margin-left: 19px;
+}
